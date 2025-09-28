@@ -1,0 +1,295 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Registration Form</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Student Registration Form</h1>
+    <p><strong>Please Enter Relevant Information</strong></p>
+
+    <form action="#">
+      <!-- Left Side -->
+      <div class="form-group">
+        <label>District (Institute District)</label>
+        <select required>
+          <option value="">Select District</option>
+          <option value="Rajshahi">Rajshahi</option>
+          <option value="Rangpur">Rangpur</option>
+          <option value="Dhaka">Dhaka</option>
+          <option value="Khulna">Khulna</option>
+          <option value="Mymensingh">Mymensingh</option>
+          <option value="Chattogram">Chattogram</option>
+          <option value="Barishal">Barishal</option>
+          <option value="Sylhet">Sylhet</option>
+        </select>
+
+        <label>Course</label>
+        <select required>
+          <option value="">Select One</option>
+          <option value="Frontend">Frontend</option>
+          <option value="Backend">Backend</option>
+          <option value="MERN Stack">MERN Stack</option>
+          <option value="SEO">Search Engine Optimization</option>
+        </select>
+
+        <label>Student Name</label>
+        <input type="text" required>
+
+        <label>Father's Name</label>
+        <input type="text" required>
+
+        <label>Mother's Name</label>
+        <input type="text" required>
+
+<label>Date of Birth</label>
+<div style="display:flex; gap:10px;">
+
+  <!-- Day -->
+  <select name="day">
+    <option value="">Day</option>
+    <!-- 1 to 31 -->
+    <option>1</option>
+    <option>2</option>
+    <option>3</option>
+    <option>4</option>
+    <option>5</option>
+    <option>6</option>
+    <option>7</option>
+    <option>8</option>
+    <option>9</option>
+    <option>10</option>
+    <option>11</option>
+    <option>12</option>
+    <option>13</option>
+    <option>14</option>
+    <option>15</option>
+    <option>16</option>
+    <option>17</option>
+    <option>18</option>
+    <option>19</option>
+    <option>20</option>
+    <option>21</option>
+    <option>22</option>
+    <option>23</option>
+    <option>24</option>
+    <option>25</option>
+    <option>26</option>
+    <option>27</option>
+    <option>28</option>
+    <option>29</option>
+    <option>30</option>
+    <option>31</option>
+  </select>
+
+  <!-- Month -->
+  <select name="month">
+    <option value="">Month</option>
+    <option>January</option>
+    <option>February</option>
+    <option>March</option>
+    <option>April</option>
+    <option>May</option>
+    <option>June</option>
+    <option>July</option>
+    <option>August</option>
+    <option>September</option>
+    <option>October</option>
+    <option>November</option>
+    <option>December</option>
+  </select>
+
+  <!-- Year -->
+  <select name="year">
+    <option value="">Year</option>
+    <!-- 1990 to 2025 -->
+    <option>1990</option>
+    <option>1991</option>
+    <option>1992</option>
+    <option>1993</option>
+    <option>1994</option>
+    <option>1995</option>
+    <option>1996</option>
+    <option>1997</option>
+    <option>1998</option>
+    <option>1999</option>
+    <option>2000</option>
+    <option>2001</option>
+    <option>2002</option>
+    <option>2003</option>
+    <option>2004</option>
+    <option>2005</option>
+    <option>2006</option>
+    <option>2007</option>
+    <option>2008</option>
+    <option>2009</option>
+    <option>2010</option>
+    <option>2011</option>
+    <option>2012</option>
+    <option>2013</option>
+    <option>2014</option>
+    <option>2015</option>
+    <option>2016</option>
+    <option>2017</option>
+    <option>2018</option>
+    <option>2019</option>
+    <option>2020</option>
+    <option>2021</option>
+    <option>2022</option>
+    <option>2023</option>
+    <option>2024</option>
+    <option>2025</option>
+  </select>
+</div>
+
+        <label>Gender</label>
+        <div class="radio-group">
+          <label><input type="radio" name="gender"> Male</label>
+          <label><input type="radio" name="gender"> Female</label>
+        </div>
+
+        <label>Email</label>
+        <input type="email" placeholder="example@email.com" required>
+
+        <label>Phone Number</label>
+        <input type="text" placeholder="01XXXXXXXXX" required>
+      </div>
+
+      <div class="vertical-line"></div>
+
+      <!-- Right Side -->
+      <div class="form-group">
+        <label>Identification Type</label>
+        <select required>
+        <option>Select Identification Type</option>
+        <option>National ID (NID)</option>
+        <option>Birth Certificate</option>
+        <option>Passport</option>
+        <option>Driving License</option>
+        <option>Student ID</option>
+        <option>Other</option>
+        </select>
+
+        <label>Identification Number</label>
+        <input type="text" required>
+
+        <label>Home District</label>
+        <select>
+<option value="">Select District</option>
+  <option>Naogaon</option>
+  <option>Bogra</option>
+  <option>Joypurhat</option>
+  <option>Natore</option>
+  <option>Chapai Nawabganj</option>
+  <option>Pabna</option>
+  <option>Rajshahi</option>
+  <option>Sirajganj</option>
+
+  <option>Barguna</option>
+  <option>Barishal</option>
+  <option>Bhola</option>
+  <option>Jhalokati</option>
+  <option>Patuakhali</option>
+  <option>Pirojpur</option>
+
+  <option>Bandarban</option>
+  <option>Brahmanbaria</option>
+  <option>Chandpur</option>
+  <option>Chattogram</option>
+  <option>Cox's Bazar</option>
+  <option>Feni</option>
+  <option>Khagrachhari</option>
+  <option>Lakshmipur</option>
+  <option>Noakhali</option>
+  <option>Rangamati</option>
+
+  <option>Dhaka</option>
+  <option>Faridpur</option>
+  <option>Gazipur</option>
+  <option>Gopalganj</option>
+  <option>Kishoreganj</option>
+  <option>Madaripur</option>
+  <option>Manikganj</option>
+  <option>Munshiganj</option>
+  <option>Narayanganj</option>
+  <option>Narsingdi</option>
+  <option>Rajbari</option>
+  <option>Shariatpur</option>
+  <option>Tangail</option>
+
+  <option>Bagerhat</option>
+  <option>Chuadanga</option>
+  <option>Jashore</option>
+  <option>Jhenaidah</option>
+  <option>Khulna</option>
+  <option>Kushtia</option>
+  <option>Magura</option>
+  <option>Meherpur</option>
+  <option>Narail</option>
+  <option>Satkhira</option>
+
+  <option>Jamalpur</option>
+  <option>Mymensingh</option>
+  <option>Netrokona</option>
+  <option>Sherpur</option>
+
+  <option>Dinajpur</option>
+  <option>Gaibandha</option>
+  <option>Kurigram</option>
+  <option>Lalmonirhat</option>
+  <option>Nilphamari</option>
+  <option>Panchagarh</option>
+  <option>Rangpur</option>
+  <option>Thakurgaon</option>
+
+  <option>Habiganj</option>
+  <option>Moulvibazar</option>
+  <option>Sunamganj</option>
+  <option>Sylhet</option>
+        </select>
+
+        
+
+        
+
+
+
+        <label>Educational Qualification</label>
+        <select>
+          <option value="">Select One</option>
+          <option>SSC</option>
+          <option>HSC</option>
+          <option>Diploma</option>
+          <option>Bachelor</option>
+          <option>Honours</option>
+          <option>BSC in CSE</option>
+          <option>Masters</option>
+          <option>Others</option>
+          
+
+        </select>
+
+        <label>Have any computer?</label>
+        <div class="radio-group">
+          <label><input type="radio" name="computer"> Yes</label>
+          <label><input type="radio" name="computer"> No</label>
+        </div>
+
+        <label>Photograph</label>
+        <input type="file" accept=".jpg,.jpeg,.png">
+        <small>Max size 1.5MB</small>
+
+        <label>Upload Your CV</label>
+        <input type="file" accept=".jpg,.jpeg,.png">
+        <small>Max size 1.5MB</small>
+
+        <button type="submit" class="submit-button">Submit Data</button>
+      </div>
+    </form>
+  </div>
+</body>
+</html>
